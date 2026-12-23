@@ -1,0 +1,14 @@
+{"timestamp": 1798060995.546, "service": "http", "src_ip": "127.0.0.1", "src_port": 56812, "event_type": "request", "method": "POST", "path": "/login", "user_agent": "Hydra", "username": "admin", "password": "admin"}
+{"timestamp": 1798060995.546, "service": "http", "src_ip": "127.0.0.1", "src_port": 56814, "event_type": "request", "method": "POST", "path": "/login", "user_agent": "Hydra", "username": "admin", "password": "password"}
+{"timestamp": 1798060995.546, "service": "http", "src_ip": "127.0.0.1", "src_port": 56830, "event_type": "request", "method": "POST", "path": "/login", "user_agent": "Hydra", "username": "root", "password": "root"}
+{"timestamp": 1798060995.547, "service": "http", "src_ip": "127.0.0.1", "src_port": 56836, "event_type": "request", "method": "POST", "path": "/login", "user_agent": "Hydra", "username": "root", "password": "123456"}
+{"timestamp": 1798060995.547, "service": "http", "src_ip": "127.0.0.1", "src_port": 56852, "event_type": "request", "method": "POST", "path": "/login", "user_agent": "Hydra", "username": "admin", "password": "admin"}
+{"timestamp": 1798060995.547, "service": "http", "src_ip": "127.0.0.1", "src_port": 56862, "event_type": "request", "method": "POST", "path": "/login", "user_agent": "Hydra", "username": "user", "password": "letmein"}
+{"timestamp": 1798060995.548, "service": "http", "src_ip": "127.0.0.1", "src_port": 56874, "event_type": "request", "method": "POST", "path": "/login", "user_agent": "Hydra", "username": "admin", "password": "password"}
+{"timestamp": 1798060995.548, "service": "http", "src_ip": "127.0.0.1", "src_port": 56876, "event_type": "request", "method": "GET", "path": "/admin", "user_agent": "masscan"}
+{"timestamp": 1798060995.548, "service": "http", "src_ip": "127.0.0.1", "src_port": 56888, "event_type": "request", "method": "GET", "path": "/.env", "user_agent": "masscan"}
+{"timestamp": 1798060995.548, "service": "http", "src_ip": "127.0.0.1", "src_port": 56900, "event_type": "request", "method": "GET", "path": "/wp-login.php", "user_agent": "masscan"}
+{"timestamp": 1798060995.549, "service": "http", "src_ip": "127.0.0.1", "src_port": 56902, "event_type": "request", "method": "GET", "path": "/phpmyadmin", "user_agent": "masscan"}
+{"timestamp": 1798060995.549, "service": "tcp", "src_ip": "127.0.0.1", "src_port": 40272, "event_type": "connect", "received": "SSH-2.0-libssh2_1.9.0\\r\\n"}
+{"timestamp": 1798060995.549, "service": "tcp", "src_ip": "127.0.0.1", "src_port": 40284, "event_type": "connect", "received": "SSH-2.0-libssh2_1.9.0\\r\\n"}
+{"timestamp": 1798060995.549, "service": "tcp", "src_ip": "127.0.0.1", "src_port": 40296, "event_type": "connect", "received": "SSH-2.0-libssh2_1.9.0\\r\\n"}
